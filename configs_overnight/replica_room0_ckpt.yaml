@@ -1,0 +1,3 @@
+inherit_from: ./configs/ReplicaBlurry/room0.yaml
+data:
+  output: ./output_overnight/replica_room0_online

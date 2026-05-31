@@ -1,0 +1,22 @@
+#!/bin/bash
+set -e
+cd /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA
+sbatch sbatch_phase10b/motion_blurparterre_B1.sbatch
+sbatch sbatch_phase10b/motion_blurparterre_B2.sbatch
+sbatch sbatch_phase10b/motion_blurparterre_B3.sbatch
+sbatch sbatch_phase10b/motion_blurparterre_B4.sbatch
+sbatch sbatch_phase10b/defocus_defocuscups_B0.sbatch
+sbatch sbatch_phase10b/defocus_defocuscups_B1.sbatch
+sbatch sbatch_phase10b/defocus_defocuscups_B2.sbatch
+sbatch sbatch_phase10b/defocus_defocuscups_B3.sbatch
+sbatch sbatch_phase10b/defocus_defocuscups_B4.sbatch
+sbatch sbatch_phase10b/defocus_defocussausage_B0.sbatch
+sbatch sbatch_phase10b/defocus_defocussausage_B1.sbatch
+sbatch sbatch_phase10b/defocus_defocussausage_B2.sbatch
+sbatch sbatch_phase10b/defocus_defocussausage_B3.sbatch
+sbatch sbatch_phase10b/defocus_defocussausage_B4.sbatch
+sbatch sbatch_phase10b/defocus_defocusseal_B0.sbatch
+sbatch sbatch_phase10b/defocus_defocusseal_B1.sbatch
+sbatch sbatch_phase10b/defocus_defocusseal_B2.sbatch
+sbatch sbatch_phase10b/defocus_defocusseal_B3.sbatch
+sbatch sbatch_phase10b/defocus_defocusseal_B4.sbatch

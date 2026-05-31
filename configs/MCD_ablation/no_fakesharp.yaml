@@ -1,0 +1,10 @@
+# Ablation on mcd_hcd_sync_s2r16 -- fake_sharp OFF, deblur ON.
+# Isolates the contribution of the fake_sharp virtual-view synthesis.
+inherit_from: ./configs/MCD/mcd_hcd_sync_s2r16.yaml
+
+fake_sharp: False
+deblur:
+  open: True
+
+data:
+  output: ./output/MCD_ablation/no_fakesharp

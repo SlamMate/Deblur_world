@@ -1,0 +1,4 @@
+inherit_from: ./configs/deblur_nerf_motion/blurparterre.yaml
+data:
+  output: /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/output_phase11e/CANON/motion_blurparterre
+sharp_loss_weight_value: 2.0

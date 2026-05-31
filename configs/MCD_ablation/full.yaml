@@ -1,0 +1,16 @@
+# Ablation on mcd_hcd_sync_s2r16 -- "AFTER" / our full method.
+# fake_sharp ON + deblur ON. Inherits the full scene chain
+# (unblur_slam.yaml <- MCD/mcd.yaml <- MCD/mcd_hcd_sync_s2r16.yaml);
+# only the ablation deltas + a private output dir are overridden here.
+inherit_from: ./configs/MCD/mcd_hcd_sync_s2r16.yaml
+
+fake_sharp: True
+deblur:
+  open: True
+
+data:
+  output: ./output/MCD_ablation/full
+
+tracking:
+  pretrained: ./pretrained/droid.pth
+  buffer: 1024

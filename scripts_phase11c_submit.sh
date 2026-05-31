@@ -1,0 +1,19 @@
+#!/bin/bash
+set -e
+cd /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_DMRfull_motion_blurbasket.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_DMRpolish_motion_blurbasket.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_R1_motion_blurgirl.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_DMRfull_motion_blurgirl.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_DMRpolish_motion_blurgirl.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_R1_motion_blurparterre.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_DMRfull_motion_blurparterre.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_DMRpolish_motion_blurparterre.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_DMRfull_defocus_defocuscups.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_DMRpolish_defocus_defocuscups.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_R1_defocus_defocussausage.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_DMRfull_defocus_defocussausage.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_DMRpolish_defocus_defocussausage.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_R1_defocus_defocusseal.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_DMRfull_defocus_defocusseal.sbatch
+sbatch /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/sbatch_phase11c/p11c_DMRpolish_defocus_defocusseal.sbatch

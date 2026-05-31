@@ -1,0 +1,4 @@
+inherit_from: ./configs/deblur_nerf_defocus/defocuscups.yaml
+data:
+  output: /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA/output_phase11d/K01/defocus_defocuscups
+sharp_loss_weight_value: 2.0

@@ -1,0 +1,10 @@
+# Ablation on mcd_hcd_sync_s2r16 -- fake_sharp ON, deblur OFF.
+# Isolates the contribution of the BAGS multi-res deblur module.
+inherit_from: ./configs/MCD/mcd_hcd_sync_s2r16.yaml
+
+fake_sharp: True
+deblur:
+  open: False
+
+data:
+  output: ./output/MCD_ablation/no_deblur

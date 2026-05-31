@@ -1,0 +1,6 @@
+inherit_from: ./configs/deblur_nerf_defocus_sw2/deblur_nerf_defocus_sw2.yaml
+scene: defocussausage
+
+cam:
+  fx: 423.072343371
+  fy: 423.072343371

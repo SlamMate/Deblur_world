@@ -1,0 +1,5 @@
+inherit_from: ./configs/deblur_nerf_defocus/defocusdaisy.yaml
+deblur:
+  multi_scale: true
+data:
+  output: ./output_ms_multi

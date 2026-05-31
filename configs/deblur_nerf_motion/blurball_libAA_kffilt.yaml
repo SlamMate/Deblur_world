@@ -1,0 +1,11 @@
+# A/B: LIB A WITH AA, extra compute_3D_filter at every KF insertion (Gap 1).
+# Samples the middle of the U-curve between canonical (densify-only) and full
+# eager (-1.79 PSNR). sbatch sets BAGS_KF_FILTER_3D=1 -> mapper.py add_next_kf
+# fires compute_3D_filter at every KF on top of the canonical sites at
+# mapper.py:486 / 1206. BAGS_ONLINE_FILTER_3D unset = default "1" = canonical
+# densify sites still fire. final_refine controlled by BAGS_REFINE_FILTER_3D
+# (other session, default both).
+# Baseline: output_libA_AB/libA_AA/blurball (PSNR 29.82).
+inherit_from: ./configs/deblur_nerf_motion/blurball.yaml
+data:
+  output: ./output_libAA_kffilt_AB/libAA_kffilt

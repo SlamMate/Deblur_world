@@ -1,0 +1,3 @@
+inherit_from: ./configs/TUM_RGBD/freiburg3_office.yaml
+data:
+  output: ./output_overnight/tum_freiburg3_office_online

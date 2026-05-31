@@ -1,0 +1,6 @@
+# A/B baseline: existing splat-slam env (2024-07 prebuilt diff_gaussian_rasterization-w-pose .so).
+# Inherits blurball.yaml, only overrides the output dir so it cannot clobber
+# the existing output/blurball.
+inherit_from: ./configs/deblur_nerf_motion/blurball.yaml
+data:
+  output: ./output_libA_AB/baseline

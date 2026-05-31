@@ -1,0 +1,5 @@
+# A/B: LIB A WITH AA, filter_3D DISABLED during online mapping, blurheron.
+# Baseline PSNR 25.24 (worst of the 10 Deblur-NeRF scenes).
+inherit_from: ./configs/deblur_nerf_motion/blurheron.yaml
+data:
+  output: ./output_libAA_nofilter3d_AB/libAA_nofilter3d

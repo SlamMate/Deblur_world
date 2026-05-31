@@ -1,0 +1,5 @@
+# A/B "LIB A WITH AA + mip-refresh fix" run, blurheron. Baseline at
+# output_libA_AB/libA_AA/blurheron (PSNR 25.24, worst of the 10).
+inherit_from: ./configs/deblur_nerf_motion/blurheron.yaml
+data:
+  output: ./output_libAA_miprefresh_AB/libAA_miprefresh

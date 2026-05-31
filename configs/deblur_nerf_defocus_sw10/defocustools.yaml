@@ -1,0 +1,6 @@
+inherit_from: ./configs/deblur_nerf_defocus_sw10/deblur_nerf_defocus_sw10.yaml
+scene: defocustools
+
+cam:
+  fx: 418.263920104
+  fy: 418.263920104

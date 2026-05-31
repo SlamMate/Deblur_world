@@ -1,0 +1,3 @@
+inherit_from: ./configs/deblur_nerf_motion/blurstair.yaml
+data:
+  output: ./output_phase9_canon_offline/blurstair

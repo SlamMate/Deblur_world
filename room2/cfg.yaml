@@ -1,0 +1,165 @@
+added_frames: 8
+adjust_cam: true
+apply_inverse_gamma: false
+averaged_frames: 36
+backend_compensation: true
+blur_threshold: 0.81
+cam:
+  H: 680
+  H_edge: 0
+  H_out: 320
+  W: 1200
+  W_edge: 0
+  W_out: 640
+  cx: 599.5
+  cy: 339.5
+  fx: 600.0
+  fy: 600.0
+  png_depth_scale: 6553.5
+clear_init: true
+composite_blur: false
+data:
+  dataset_root: ./datasets/replica_blur/
+  input_folder: room_2
+  output: .
+dataset: replica_blurry
+deblur:
+  ks1: 3
+  ks2: 5
+  ks3: 9
+  ks_ss: 3
+  multi_scale: false
+  not_use_pe: false
+  not_use_rgbd: false
+  open: true
+device: cuda:0
+evssm_checkpoint: ./pretrained/net_g_latest_batch_8_no_NYU.pth
+exam_blur_score: true
+fake_sharp: true
+fake_sharp_gt: false
+final_visual_frames_ba: false
+inherit_from: configs/ReplicaBlurry/replica.yaml
+interpolation: linear
+mapping:
+  BA: false
+  Calibration:
+    depth_scale: 6553.5
+    distorted: false
+  Training:
+    alpha: 0.8
+    edge_threshold: 4
+    gaussian_extent: 1.0
+    gaussian_reset: 2001
+    gaussian_th: 0.005
+    gaussian_update_every: 150
+    gaussian_update_offset: 50
+    gt_camera: false
+    init_gaussian_extent: 30
+    init_gaussian_reset: 500
+    init_gaussian_th: 0.005
+    init_gaussian_update: 100
+    init_itr_num: 1050
+    kf_min_translation: 0.02
+    kf_overlap: 0.95
+    kf_translation: 0.04
+    lr:
+      cam_rot_delta: 0.003
+      cam_trans_delta: 0.001
+    mapping_itr_num: 100
+    pose_window: 5
+    prune_mode: slam
+    rgb_boundary_threshold: 0.01
+    size_threshold: 20
+    spherical_harmonics: false
+    ssim_loss: false
+    tracking_itr_num: 100
+    window_size: 10
+  adaptive_pointsize: true
+  eval_before_final_ba: true
+  every_keyframe: 1
+  final_refine_iters: 26000
+  model_params:
+    sh_degree: 0
+  move_points: true
+  online_plotting: true
+  opt_params:
+    densification_interval: 100
+    densify_from_iter: 500
+    densify_grad_threshold: 0.0002
+    densify_until_iter: 15000
+    feature_lr: 0.0025
+    iterations: 30000
+    lambda_dssim: 0.2
+    lambda_rot_smooth: 0.0
+    lambda_total_variation: 0.0
+    lambda_trans_smooth: 0.0
+    opacity_lr: 0.05
+    opacity_reset_interval: 3000
+    percent_dense: 0.01
+    position_lr_delay_mult: 0.01
+    position_lr_final: 1.6e-06
+    position_lr_init: 0.00016
+    position_lr_max_steps: 30000
+    rotation_lr: 0.001
+    scaling_lr: 0.001
+  pcd_downsample: 32
+  pcd_downsample_init: 16
+  pipeline_params:
+    compute_cov3D_python: false
+    convert_SHs_python: false
+  point_size: 0.05
+max_frames: -1
+meshing:
+  gt_mesh_path: ./datasets/cull_replica_mesh/room2.ply
+  mesh: false
+  mesh_before_final_ba: false
+mono_prior:
+  depth: omnidata
+  depth_pretrained: ./pretrained/omnidata_dpt_depth_v2.ckpt
+  predict_online: true
+n_virtual_cams: 7
+only_tracking: false
+realtime_pose_sync: false
+scene: room2
+setup_seed: 43
+sharp_judge: false
+sharp_loss_weight: false
+sharp_loss_weight_value: 2.0
+sharp_weight_final: false
+sharp_weight_final_value: 2.0
+stride: 1
+tracking:
+  backend:
+    BA_type: DSPO
+    ba_freq: 50
+    final_ba: true
+    loop_nms: 25
+    loop_radius: 1
+    loop_thresh: 25.0
+    loop_window: 50
+    nms: 5
+    normalize: true
+    radius: 1
+    thresh: 25.0
+  beta: 0.6
+  buffer: 400
+  frontend:
+    enable_loop: true
+    enable_online_ba: true
+    keyframe_thresh: 2.25
+    max_factors: 100
+    nms: 1
+    radius: 2
+    thresh: 25.0
+    window: 50
+  max_age: 50
+  mono_thres: false
+  motion_filter:
+    thresh: 1.75
+  multiview_filter:
+    thresh: 0.01
+    visible_num: 2
+  pretrained: ./pretrained/droid.pth
+  warmup: 8
+verbose: true
+warmup_mapper: false

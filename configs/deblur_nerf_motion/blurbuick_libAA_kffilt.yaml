@@ -1,0 +1,5 @@
+# A/B: LIB A WITH AA, extra compute_3D_filter at every KF (Gap 1), blurbuick.
+# Baseline: output_libA_AB/libA_AA/blurbuick (PSNR 25.89, 2nd-worst).
+inherit_from: ./configs/deblur_nerf_motion/blurbuick.yaml
+data:
+  output: ./output_libAA_kffilt_AB/libAA_kffilt

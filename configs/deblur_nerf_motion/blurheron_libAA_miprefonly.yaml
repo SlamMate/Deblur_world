@@ -1,0 +1,4 @@
+# A/B mip-refresh ONLY in final_refine, blurheron. Baseline 25.24 PSNR.
+inherit_from: ./configs/deblur_nerf_motion/blurheron.yaml
+data:
+  output: ./output_libAA_miprefonly_AB/libAA_miprefonly

@@ -1,0 +1,3 @@
+inherit_from: ./configs/deblur_nerf_motion/blurgirl.yaml
+data:
+  output: ./output_rollback_f3doff/motion_blurgirl_online

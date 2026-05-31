@@ -1,0 +1,5 @@
+inherit_from: ./configs/deblur_nerf_motion/blurbuick.yaml
+deblur:
+  multi_scale: false
+data:
+  output: ./output_ms_single

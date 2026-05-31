@@ -1,0 +1,3 @@
+inherit_from: ./configs/deblur_nerf_defocus/defocustools.yaml
+data:
+  output: ./output_overnight/defocus_defocustools_online

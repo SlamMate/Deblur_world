@@ -1,0 +1,27 @@
+#!/bin/bash
+set -e
+cd /ivi/zfs/s0/original_homes/qzhang/BAGS-SLAM-libA-AA
+# skipped: 177252 already running
+sbatch sbatch_phase10a/motion_blurbasket_A1.sbatch
+sbatch sbatch_phase10a/motion_blurbasket_A2.sbatch
+sbatch sbatch_phase10a/motion_blurbasket_A3.sbatch
+sbatch sbatch_phase10a/motion_blurgirl_A0.sbatch
+sbatch sbatch_phase10a/motion_blurgirl_A1.sbatch
+sbatch sbatch_phase10a/motion_blurgirl_A2.sbatch
+sbatch sbatch_phase10a/motion_blurgirl_A3.sbatch
+sbatch sbatch_phase10a/motion_blurparterre_A0.sbatch
+sbatch sbatch_phase10a/motion_blurparterre_A1.sbatch
+sbatch sbatch_phase10a/motion_blurparterre_A2.sbatch
+sbatch sbatch_phase10a/motion_blurparterre_A3.sbatch
+sbatch sbatch_phase10a/defocus_defocuscups_A0.sbatch
+sbatch sbatch_phase10a/defocus_defocuscups_A1.sbatch
+sbatch sbatch_phase10a/defocus_defocuscups_A2.sbatch
+sbatch sbatch_phase10a/defocus_defocuscups_A3.sbatch
+sbatch sbatch_phase10a/defocus_defocussausage_A0.sbatch
+sbatch sbatch_phase10a/defocus_defocussausage_A1.sbatch
+sbatch sbatch_phase10a/defocus_defocussausage_A2.sbatch
+sbatch sbatch_phase10a/defocus_defocussausage_A3.sbatch
+sbatch sbatch_phase10a/defocus_defocusseal_A0.sbatch
+sbatch sbatch_phase10a/defocus_defocusseal_A1.sbatch
+sbatch sbatch_phase10a/defocus_defocusseal_A2.sbatch
+sbatch sbatch_phase10a/defocus_defocusseal_A3.sbatch

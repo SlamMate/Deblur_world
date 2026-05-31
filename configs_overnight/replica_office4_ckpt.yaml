@@ -1,0 +1,3 @@
+inherit_from: ./configs/ReplicaBlurry/office4.yaml
+data:
+  output: ./output_overnight/replica_office4_online

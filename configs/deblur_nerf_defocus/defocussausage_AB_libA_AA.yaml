@@ -1,0 +1,6 @@
+# Defocus canonical baseline (LIB A WITH AA, filter_3D on at canonical
+# densify-coupled cadence). Mirrors motion baseline at
+# output_libA_AB/libA_AA/<motion-scene>. defocussausage.
+inherit_from: ./configs/deblur_nerf_defocus/defocussausage.yaml
+data:
+  output: ./output_libA_AB/libA_AA

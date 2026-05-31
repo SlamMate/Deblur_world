@@ -1,0 +1,3 @@
+inherit_from: ./configs/TUM_RGBD/freiburg2_xyz.yaml
+data:
+  output: ./output_overnight/tum_freiburg2_xyz_canon

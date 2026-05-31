@@ -1,0 +1,3 @@
+inherit_from: ./configs/ReplicaBlurry/office3.yaml
+data:
+  output: ./output_overnight/replica_office3_canon

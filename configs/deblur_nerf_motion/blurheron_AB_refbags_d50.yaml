@@ -1,0 +1,3 @@
+inherit_from: ./configs/deblur_nerf_motion/blurheron.yaml
+data:
+  output: ./output_refbags_d50_AB/refbags_d50

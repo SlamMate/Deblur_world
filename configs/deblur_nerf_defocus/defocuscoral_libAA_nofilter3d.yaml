@@ -1,0 +1,7 @@
+# Defocus A/B: filter_3D DISABLED during online mapping
+# (BAGS_ONLINE_FILTER_3D=0). Tests whether the +1.33 PSNR online benefit
+# observed on 3 motion scenes generalizes to defocus blur. Compare to
+# canonical baseline output_libA_AB/libA_AA/defocuscoral. Scene: defocuscoral.
+inherit_from: ./configs/deblur_nerf_defocus/defocuscoral.yaml
+data:
+  output: ./output_libAA_nofilter3d_AB/libAA_nofilter3d

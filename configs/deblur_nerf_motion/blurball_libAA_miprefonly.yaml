@@ -1,0 +1,8 @@
+# A/B "LIB A WITH AA + mip-refresh ONLY in final_refine" run, blurball.
+# Variant after the 3-site fix regressed (-1.79 mean PSNR over blurball/heron/buick,
+# job 173076). This variant keeps only the final_refine post-deformation refresh
+# (mapper.py:~1501); the online run() and add_next_kf refreshes have been reverted.
+# Baseline at output_libA_AB/libA_AA/blurball (PSNR 29.82).
+inherit_from: ./configs/deblur_nerf_motion/blurball.yaml
+data:
+  output: ./output_libAA_miprefonly_AB/libAA_miprefonly

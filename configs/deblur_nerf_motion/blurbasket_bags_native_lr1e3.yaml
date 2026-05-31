@@ -1,0 +1,3 @@
+inherit_from: ./configs/deblur_nerf_motion/blurbasket.yaml
+data:
+  output: ./output_bags_native_lr1e3/blurbasket

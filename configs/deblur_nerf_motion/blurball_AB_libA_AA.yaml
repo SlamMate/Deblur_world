@@ -1,0 +1,8 @@
+# A/B "LIB A WITH AA" run: splat-slam1 env, libA-dgr-aa-pose .so with
+# `antialiasing=True` in the renderer settings (patched in
+# thirdparty/gaussian_splatting/gaussian_renderer/__init__.py). Compare PSNR
+# against the existing AB baseline (output_libA_AB/baseline/blurball,
+# mean_psnr=30.0501 from job 170784).
+inherit_from: ./configs/deblur_nerf_motion/blurball.yaml
+data:
+  output: ./output_libA_AB/libA_AA

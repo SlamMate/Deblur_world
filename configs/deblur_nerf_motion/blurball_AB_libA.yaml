@@ -1,0 +1,6 @@
+# A/B LIB A: splat-slam1 env with libA-wpose-pristine (fresh build of dgr-wpose
+# source against cu118 nvcc 11.8.89 standalone toolchain).
+# Same code/scene/seed as baseline; only the rasterizer .so differs.
+inherit_from: ./configs/deblur_nerf_motion/blurball.yaml
+data:
+  output: ./output_libA_AB/libA

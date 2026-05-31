@@ -1,0 +1,10 @@
+# Ablation on mcd_hcd_sync_s2r16 -- "BEFORE" / vanilla.
+# fake_sharp OFF + deblur OFF: neither of our two contributions active.
+inherit_from: ./configs/MCD/mcd_hcd_sync_s2r16.yaml
+
+fake_sharp: False
+deblur:
+  open: False
+
+data:
+  output: ./output/MCD_ablation/baseline

@@ -1,0 +1,2 @@
+  our refine after_refine             all_psnr=22.951  sharp_psnr=23.599  sharp_lpips=0.1489
+  canonical BAGS (Phase 7e)           all_psnr=24.531  sharp_psnr=28.728  sharp_lpips=0.0545
