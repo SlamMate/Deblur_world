@@ -190,6 +190,32 @@ sbatch --gres=gpu:rtx_3090:1 run_repro_i2slam.sbatch configs/deblur_nerf_motion/
 - **Blurry-fail frames** are modeled with `n_virtual_cams` sub-frame poses inside the rasterizer to invert motion-blur formation (Eq. 1 of the paper).
 - **Global consistency** comes from DSPO/DBA local bundle adjustment, loop closure detection, and a final-stage global BA + multi-scale refinement (`mapping.final_refine_iters: 26000`).
 
+## 🧪 Experimental Extensions
+
+Two follow-up research directions explored on top of the released pipeline. These are ablation-style studies — the headline paper numbers above use the canonical (no-MipSplat) configuration; the env gates below default to **off** so paper-faithful runs are unchanged.
+
+### 1. Integrating MipSplat via direct multi-resolution rendering
+
+**Finding: the multi-resolution supervision must be produced by _rendering_ at a reduced sampling rate — not by downsampling the full-resolution render in image space.**
+
+- **Image-space** multi-resolution (render at full resolution, then bilinearly downsample the output) makes MipSplat's per-Gaussian 3D smoothing filter and antialiasing over-smooth the *sharp latent* Gaussian field, severely degrading sharp PSNR (**−7 to −11 dB** on `after_refine`, even once train- and eval-time Mip are made consistent). This is why naively adding MipSplat to the pipeline hurt.
+- **Direct multi-resolution rendering** — rasterizing at `H/s × W/s` with the field-of-view (and thus focal-in-pixels) reduced, refreshing the per-Gaussian 3D filter at each scale, and evaluating with Mip on — **recovers all of that loss back to parity**. This is the correct way to integrate MipSplat.
+  Env gates: `BAGS_DIRECT_MULTIRES` (offline refine), `BAGS_DIRECT_MULTIRES_ONLINE` (online mapping), `BAGS_EVAL_MIP` (consistent Mip-on evaluation). The runtime rasterizer used for this study is `thirdparty/diff-gaussian-rasterization-libA-dgr-aa-pose` (graphdeco `dr_aa` antialiasing + w-pose).
+
+However, on Deblur-NeRF the full MipSplat pipeline does **not exceed** the canonical (no-Mip) baseline on sharp PSNR (6-scene checkpoint-replay study, `after_refine` PSNR):
+
+| | motion (3 scenes) | defocus (3 scenes) |
+|---|---|---|
+| Canonical (no MipSplat) | **26.03** | **27.02** |
+| Full direct-multi-res MipSplat | 25.63 | 26.80 |
+| Δ | −0.40 | −0.22 |
+
+MipSplat wins on only 1 of 6 scenes (`defocuscups`, +0.31 dB), and enabling Mip in the tracking-coupled *online* phase additionally degrades the pre-refinement reconstruction by 1–3 dB. **Takeaway:** direct multi-resolution rendering is the correct integration path (image-space manipulation fails badly), but MipSplat does not improve sharp PSNR over the baseline in this deblur-SLAM setting.
+
+### 2. `deblur_fail` keyframes: larger blur kernel instead of BAD loss
+
+For keyframes classified as *blurry-fail*, replacing the BAD-loss virtual-camera path with a single larger blur kernel yields slightly better results in our internal testing. (Full ablation to follow.)
+
 ## ⚠️ Pre-trained Model Loading & Limitations
 The pre-trained models can be loaded directly by referring to the [EVSSM repository](https://github.com/kkkls/EVSSM).
 
